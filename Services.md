@@ -3,13 +3,17 @@ Services are small indicators displayed in dashboard app card.
 
 # Available services
 
+Keep in mind that api endpoint are automatically extract from the "url" property. To set a specific one you can add the following line :
+```json
+   "endpoint": "https://portainer.example.com",
+```
+
 ## Portainer
 
 ```json
 {
    "name": "Portainer",
-   "url": "https://portainer.example.com/#!/1/docker/dashboard",
-   "endpoint": "https://portainer.example.com", # Optional
+   "url": "https://portainer.example.com",
    "type": "portainer",
    "apiKey": "---", # Your Portainer api key 
    "endpoints": [
@@ -17,7 +21,7 @@ Services are small indicators displayed in dashboard app card.
    ]
 }
 ```
-To generate an API key check doc [here](https://docs.portainer.io/v/ce-2.11/api/access)
+To generate an API key check Portainer doc [here](https://docs.portainer.io/v/ce-2.11/api/access).
 
 ## Servarr : Radarr, Sonarr & Prowlarr
 ```json
@@ -28,7 +32,7 @@ To generate an API key check doc [here](https://docs.portainer.io/v/ce-2.11/api/
    "apiKey": "---"
 }
 ```
-To get an API key go to : Settings > General > Security
+To generate an API key go to : Settings > General > Security.
 
 ## Pi-Hole
 ```json
@@ -39,7 +43,7 @@ To get an API key go to : Settings > General > Security
    "apiKey": "---"
 }
 ```
-To get an API Key go to Settings > API / Web interface > Show API token
+To generate an API Key go to : Settings > API / Web interface > Show API token.
 
 ## Healthchecks.io
 ```json
