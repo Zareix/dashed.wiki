@@ -62,3 +62,16 @@ You can either use :
 - SVG badge -> will render the whole badge as an img
 - JSON api url -> will render an indicator with number of errors if any, else nothing.
 
+## Ping
+Ping the app and check if status code is valid.
+```json
+{
+  "name": "My App",
+  "url": "https://myapp.example.com",
+  "type": "ping",
+  "allowedStatusCode": [200, 204], // Optional, defaults to [200]
+  "headers": { // Optional headers for the request
+    "X-Api-Key": "secret"
+  }
+}
+```
