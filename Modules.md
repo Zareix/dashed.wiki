@@ -4,7 +4,7 @@ You can choose between 24h or 12h format and choose if you want to display secon
 ```json
 {
   ...
-  "settings": {
+  "modules": {
     "clock": {
       "is24h": true, // Or false for 12h format 
       "showSeconds": true
