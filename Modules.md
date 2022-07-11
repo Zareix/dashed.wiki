@@ -27,6 +27,7 @@ You can choose between 24h or 12h format and choose if you want to display secon
   },
   ...
 }
+```
 You can either use : 
 - SVG badge -> will render the whole badge as an img
 - JSON api url -> will render an indicator with number of errors if any, else nothing.
